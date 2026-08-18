@@ -1,3 +1,5 @@
+
+
 # A multimodal integration system based on artificial intelligence for pneumonia identification and prognosis prediction
 Copyright (C) 2023 
 > Jun Shao, Jiechao Ma, Yizhou Yu, Shu Zhang, Wenyang Wang, Weimin Li, Chengdi Wang (chengdi_wang@scu.edu.cn)
@@ -18,7 +20,7 @@ Modified from [mmclassification](https://github.com/open-mmlab/mmclassification)
 ### Requirements
 - Python 3.6+
 - PyTorch 1.3+
-- [mmcv](https://github.com/open-mmlab/mmcv) 1.1.4+
+- [mmcv](https://github.com/open-mmlab/mmcv) 1.4.2+
 
 ### Install
 a. Create a conda virtual environment and activate it.
@@ -115,4 +117,3 @@ bash scripts/task1_pne_infections_2cls.sh test
 
 ## Contact
 If you have questions or suggestions, please open an issue here.
-
